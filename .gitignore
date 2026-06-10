@@ -1,0 +1,14 @@
+# Ignore SSH key installer because it contains Raspberry Pi credentials
+install_ssh_key.py
+
+# Ignore Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Ignore IDE files
+.vscode/
+.idea/
